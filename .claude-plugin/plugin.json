@@ -5,7 +5,7 @@
   "description": "Construction takeoff and estimating: measure PDF drawings, price jobs from your library, and build and send estimates in Assemble.",
   "author": { "name": "Assemble Pro", "url": "https://assemblepro.com" },
   "homepage": "https://assemblepro.com/mcp",
-  "repository": "https://github.com/assemblepro/assemble-claude-plugin",
+  "repository": "https://github.com/assemblepro/assemble-pro-plugin",
   "license": "MIT",
   "keywords": ["construction", "takeoff", "estimating", "quotes", "builders", "contractors"],
   "icon": "./logo.png",

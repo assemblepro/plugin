@@ -47,7 +47,7 @@ The plugin runs no local code. It sends requests only to the Assemble server abo
 - Bump `version` in both `plugin.json` and `.claude-plugin/plugin.json`.
 - `claude plugin validate .` must pass.
 - ChatGPT submission ZIP: `scripts/build-chatgpt-zip.sh` (writes to `dist/`).
-- Renaming this repo: follow [docs/renaming-the-repo.md](docs/renaming-the-repo.md). Don't rename it from GitHub settings on its own.
+- This repo replaced `assemble-claude-plugin` and `assemble-chatgpt-plugin`. See [docs/moving-from-the-old-repos.md](docs/moving-from-the-old-repos.md) for what still points at them.
 
 ## Install
 
@@ -55,7 +55,8 @@ The plugin runs no local code. It sends requests only to the Assemble server abo
 - **Claude Code:**
 
   ```
-  /plugin install assemble-pro --marketplace assemblepro/assemble-claude-plugin
+  /plugin marketplace add assemblepro/assemble-pro-plugin
+  /plugin install assemble-pro@assemblepro
   ```
 
 ## Requirements
