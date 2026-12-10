@@ -8,7 +8,7 @@ Three listings read from two places: the live server (`app.assemblepro.com/api/m
 | **Skills, README, icons** (this repo) | Merge to `main` | New ZIP + review | Nothing |
 | **Connector URL, name or description** | Edit the listing | New ZIP + review | Republish `server.json` |
 
-Who: Jonathan owns the Claude (Team account) and OpenAI portals. Anyone with the signing key can publish to the registry.
+Who: whoever owns the Claude directory and OpenAI platform accounts submits there. Anyone with the signing key can publish to the registry.
 
 ## 1. Server changes (new or changed tools)
 
