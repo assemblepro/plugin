@@ -43,11 +43,7 @@ The plugin runs no local code. It sends requests only to the Assemble server abo
 
 ## Releasing
 
-- Ship server changes first. The skills name tools (`list_measurements`, `preview_measurements_edit`, `preview_takeoff_import`, `apply_now`) that must be live on `app.assemblepro.com` before a plugin release that mentions them.
-- Bump `version` in both `plugin.json` and `.claude-plugin/plugin.json`.
-- `claude plugin validate .` must pass.
-- ChatGPT submission ZIP: `scripts/build-chatgpt-zip.sh` (writes to `dist/`).
-- This repo replaced `assemble-claude-plugin` and `assemble-chatgpt-plugin`. See [docs/moving-from-the-old-repos.md](docs/moving-from-the-old-repos.md) for what still points at them.
+See [docs/updating-the-listings.md](docs/updating-the-listings.md): what to do for Claude, ChatGPT and the MCP Registry after a server or plugin change. This repo replaced `assemble-claude-plugin` and `assemble-chatgpt-plugin` ([docs/moving-from-the-old-repos.md](docs/moving-from-the-old-repos.md)).
 
 ## Install
 
