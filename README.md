@@ -55,7 +55,7 @@ The plugin runs no local code. It sends requests only to the Assemble server abo
 - **Claude Code:**
 
   ```
-  /plugin marketplace add assemblepro/assemble-pro-plugin
+  /plugin marketplace add assemblepro/plugin
   /plugin install assemble-pro@assemblepro
   ```
 
