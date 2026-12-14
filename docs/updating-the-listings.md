@@ -1,12 +1,14 @@
 # Updating Claude, ChatGPT and the MCP Registry
 
-Three listings read from two places: the live server (`app.assemblepro.com/api/mcp`) and this repo. What you changed decides what you do.
+The listings read from two places: the live server (`app.assemblepro.com/api/mcp`) and this repo. What you changed decides what you do.
 
 | You changed | Claude | ChatGPT | MCP Registry |
 |---|---|---|---|
 | **Tools on the server** (app repo release) | Nothing to submit | Nothing to submit, but new tools wait for OpenAI's approval | Nothing |
 | **Skills, README, icons** (this repo) | Merge to `main` | New ZIP + review | Nothing |
 | **Connector URL, name or description** | Edit the listing | New ZIP + review | Republish `server.json` |
+
+Gemini CLI and the Docker MCP Catalog need nothing for tool or skill changes: Gemini reads this repo's `main` (its gallery recrawls daily) and Docker reads the tool list from the server. A new connector URL means editing `gemini-extension.json` here and opening a PR against `servers/assemble-pro/server.yaml` in `docker/mcp-registry`.
 
 Who: whoever owns the Claude directory and OpenAI platform accounts submits there. Anyone with the signing key can publish to the registry.
 
@@ -19,7 +21,7 @@ Ship them in the app repo first. Skills that name a tool must never reach users 
 
 ## 2. Plugin changes (this repo)
 
-1. Branch, make the change, and bump `version` in **both** `plugin.json` and `.claude-plugin/plugin.json` (same number).
+1. Branch, make the change, and bump `version` in `plugin.json`, `.claude-plugin/plugin.json` and `gemini-extension.json` (same number).
 2. Run `claude plugin validate .`. It must pass.
 3. Open a PR and merge it to `main`.
 

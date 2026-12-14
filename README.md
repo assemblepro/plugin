@@ -19,6 +19,7 @@ One repo serves both Claude and ChatGPT (and other clients that read the Agent P
 |---|---|
 | `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`, `.mcp.json`, `logo.png` | Claude (Claude Code, claude.ai, Cowork) |
 | `plugin.json`, `mcp.json`, `assets/` | ChatGPT and Agent Plugins clients (Codex, Copilot, Cursor) |
+| `gemini-extension.json` | Gemini CLI |
 | `skills/` | Both |
 
 Both MCP files point at `https://app.assemblepro.com/api/mcp` (OAuth sign-in; you choose which permissions to grant).
@@ -54,6 +55,15 @@ See [docs/updating-the-listings.md](docs/updating-the-listings.md): what to do f
   /plugin marketplace add assemblepro/plugin
   /plugin install assemble-pro@assemblepro
   ```
+- **ChatGPT:** find Assemble in the ChatGPT app directory and connect it.
+- **Gemini CLI:**
+
+  ```
+  gemini extensions install https://github.com/assemblepro/plugin
+  ```
+
+  Sign in when Gemini opens the browser (`/mcp auth assemble` to sign in again).
+- **Any other MCP client:** add `https://app.assemblepro.com/api/mcp` as a remote (streamable HTTP) server. It signs in with OAuth.
 
 ## Requirements
 
