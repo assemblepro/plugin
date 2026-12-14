@@ -46,7 +46,7 @@
         "composerIcon": "./assets/composer-icon.png"
       },
       "review": {
-        "demo_recording_url": "https://REPLACE-WITH-UNLISTED-VIDEO-URL",
+        "demo_recording_url": "https://www.loom.com/share/36c2e20da40f4034849b5bb9c443e826",
         "commerce": false,
         "test_cases": {
           "positive": [
@@ -98,7 +98,7 @@
         }
       },
       "publication": {
-        "release_notes": "Adds skills for workspace setup, tracking won jobs and importing a prepared takeoff; takeoff skill covers current connector limits."
+        "release_notes": "First release: measure drawings, price jobs from your library, keep supplier prices current and track won jobs in Assemble."
       }
     }
   },

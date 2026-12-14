@@ -6,7 +6,12 @@
       "url": "https://app.assemblepro.com/api/mcp",
       "extensions": {
         "com.openai": {
-          "auth": { "type": "oauth", "client": { "mode": "cimd" } }
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://app.assemblepro.com/oauth/authorize",
+            "tokenUrl": "https://app.assemblepro.com/oauth/token",
+            "client": { "mode": "cimd" }
+          }
         }
       }
     }
