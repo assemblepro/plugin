@@ -12,6 +12,7 @@ Run the stages in order. Stop for the user's review after the takeoff (stage 5) 
 
 - Call `get_workspace_info` first. Use its unit system (metric or imperial) and currency in every number you write or show. Never convert between systems unless asked.
 - Every change is a `preview_...` call, then `apply_change`. Summarise each preview in one or two lines (what changes, totals before and after, warnings). Ask before applying, unless the user has said to go ahead without asking: then pass `apply_now: true` where a tool offers it and report afterwards. Always ask before anything that deletes, retires or reprices across the whole workspace, and before sending anything to a customer.
+- The user's chat app may show its own confirmation before a tool that changes or replaces existing data, even for a preview and even with `apply_now`. That comes from the app, not from you or Assemble: don't promise a run with no prompts, and if the user declines one, don't call the tool again until they ask.
 - Never invent or compute quantities. Assemble measures at the sheet's scale. If you can't measure something reliably, say so and ask, or add a clearly labelled provisional sum.
 - Money units differ: estimate line, budget and payment tools take **cents** (1250 = 12.50). Library, template and price tools take currency (12.50).
 - Prefer the user's templates, assemblies and library items over custom rates. Say when you had to add a custom row.
@@ -39,6 +40,7 @@ End every takeoff or estimate with the relevant part of this, in plain words:
 - Quantities far too big or small: the sheet scale is wrong. Reset it; measurements recalculate.
 - Previews expire after 30 minutes or once used. If `apply_change` says a preview is gone, make it again.
 - A tool says a permission is missing: tell the user to reconnect Assemble and tick it.
+- A tool is refused because of the workspace's plan: give the user the reason and the link from the error as written, then stop. Don't retry, and don't try another tool to get round it.
 - Estimate behind the takeoff: re-run `preview_estimate_from_takeoff`.
 - A shape is wrong: find it with `list_measurements` and fix or delete it with `preview_measurements_edit`. Don't draw a second one over it.
 - A quantity moved on refresh with no edit: check `get_quantities` warnings for mixed heights or pitches in the group, and hidden sheets.

@@ -36,7 +36,7 @@ Each skill teaches the AI one job in Assemble. They load on their own when a req
 | `tracking-won-jobs` | Records won or lost, logs deposits and stage payments, works through the order list and reports your pipeline. | "The Murphy job was accepted and paid 30%", "Mark the timber as ordered", "What did I quote this month?" |
 | `importing-a-takeoff` | Loads a takeoff measured somewhere else (another tool, a script, your own agents) in one call: every group on every sheet, as image pixels or PDF points, then checks the totals. | "Import this takeoff JSON into the Oak Street job", "Upload these 275 groups" |
 
-Every change is previewed before it's saved. If you tell the AI to go ahead without asking, it saves in one step instead and reports what it did. It always asks before sending anything to a customer or changing prices across your whole workspace.
+Every change is previewed before it's saved. If you tell the AI to go ahead without asking, it saves in one step instead and reports what it did. Your chat app (Claude, ChatGPT) may still show its own confirmation before a tool that changes or replaces existing data, even for a preview. The AI always asks before sending anything to a customer or changing prices across your whole workspace.
 
 Skill frontmatter sticks to the fields every client accepts (`name`, `description`, `license`). Keep it that way: Claude-only fields break uploads to claude.ai and other clients.
 
