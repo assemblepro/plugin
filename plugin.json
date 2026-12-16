@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "assemble-pro",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Construction takeoff and estimating: measure PDF drawings, price jobs from your library, and build estimates in Assemble.",
   "author": {
     "name": "Assemble Pro",
