@@ -13,8 +13,8 @@
 | Room floor area | `preview_detect_room` | One point inside the room, or its printed label |
 | Walls, runs, skirting, fascia | `preview_measurements` (lines or polylines) | Add `height` to turn length into wall area |
 | Slabs, decks, roofs | `preview_measurements` (areas or rectangles) | `depth` gives volume; `pitch` ("30" or "6:12") adjusts roof area |
-| Doors, windows, fixtures | `preview_count_text` | Counts printed tags such as "D1". Crop to leave out schedules and legends |
-| Many groups at once, or a takeoff from another tool | `preview_takeoff_import` | See the importing-a-takeoff skill |
+| Doors, windows, fixtures | `preview_count_text` | Counts printed tags such as "D1", including beams and sockets. Crop to leave out schedules and legends, then check every tag in the schedule was counted or measured |
+| More than a few groups at once, or a takeoff from another tool | `preview_takeoff_import` | See the importing-a-takeoff skill |
 
 Measure into the template's groups (`group_id` or `group_name`) so quantities land on the right estimate rows. Name shapes clearly ("North wall", "Bedroom 2"). Assemble snaps points to the drawing's linework; check the preview image before applying.
 
