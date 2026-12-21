@@ -3,7 +3,7 @@
 ## Before you measure
 
 - Look first: `get_page_image` (use `crop` to zoom) and `get_page_text` for room names, tags and dimensions.
-- **Coordinates.** A `crop` is given in pixels of the full sheet image. Points you pass alongside a crop are pixels of the *cropped* image (its top-left is 0,0). Assemble refuses points that fall outside the image, so if you see that error, you mixed the two.
+- **Coordinates.** A `crop` is given in pixels of the full sheet image. Points you pass alongside a crop are pixels of the *cropped* image (its top-left is 0,0). If some fall outside it but all fit the full sheet, Assemble reads every point as full-sheet pixels and warns you: check the shapes on the image. If they fit neither, it refuses them.
 - **One trade per sheet copy.** Ask the user to duplicate the sheet in the app once per trade and rename each copy (for example "A-101 Ground Floor: Drywall"). Find the copies with `list_drawings`, check each has a scale, and measure each trade only on its copy.
 
 ## Which tool
