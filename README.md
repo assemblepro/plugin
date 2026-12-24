@@ -67,10 +67,10 @@ See [docs/updating-the-listings.md](docs/updating-the-listings.md): what to do f
 
 ## Requirements
 
-An Assemble account (https://assemblepro.com). Sign in when Claude asks you to connect.
+An Assemble account at [assemblepro.com](https://assemblepro.com/?utm_source=github&utm_medium=plugin). Sign in when Claude asks you to connect.
 
 ## Support and privacy
 
-- Docs: https://assemblepro.com/mcp
+- Docs: [assemblepro.com/mcp](https://assemblepro.com/mcp?utm_source=github&utm_medium=plugin)
 - Support: support@assemblepro.com
 - Privacy policy: https://app.assemblepro.com/privacy

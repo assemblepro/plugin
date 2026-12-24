@@ -1,13 +1,13 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "assemble-pro",
-  "version": "1.1.3",
+  "version": "1.1.4",
   "description": "Construction takeoff and estimating: measure PDF drawings, price jobs from your library, and build estimates in Assemble.",
   "author": {
     "name": "Assemble Pro",
-    "url": "https://assemblepro.com"
+    "url": "https://assemblepro.com/?utm_source=chatgpt&utm_medium=plugin"
   },
-  "homepage": "https://assemblepro.com/mcp",
+  "homepage": "https://assemblepro.com/mcp?utm_source=chatgpt&utm_medium=plugin",
   "license": "MIT",
   "keywords": [
     "construction",
@@ -30,8 +30,8 @@
           "Update library prices from supplier lists",
           "Summarise jobs, customers and pipeline"
         ],
-        "websiteURL": "https://assemblepro.com",
-        "supportURL": "https://assemblepro.com/contact",
+        "websiteURL": "https://assemblepro.com/?utm_source=chatgpt&utm_medium=plugin",
+        "supportURL": "https://assemblepro.com/contact?utm_source=chatgpt&utm_medium=plugin",
         "privacyPolicyURL": "https://app.assemblepro.com/privacy",
         "termsOfServiceURL": "https://app.assemblepro.com/terms",
         "defaultPrompt": [
