@@ -55,7 +55,7 @@ See [docs/updating-the-listings.md](docs/updating-the-listings.md): what to do f
   /plugin marketplace add assemblepro/plugin
   /plugin install assemble-pro@assemblepro
   ```
-- **ChatGPT:** find Assemble in the ChatGPT app directory and connect it.
+- **ChatGPT:** Assemble isn't in ChatGPT's directory yet. Turn on Developer mode and add it by its address: [the steps](https://assemblepro.com/mcp?utm_source=github&utm_medium=plugin).
 - **Gemini CLI:**
 
   ```
